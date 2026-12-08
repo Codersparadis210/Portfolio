@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shah &amp; Zhen — Software &amp; Security Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div>
+      <span class="brand-name">Shah &amp; Zhen</span>
+      <span class="brand-sub">UMass Boston &bull; IT &amp; Computer Forensics</span>
+    </div>
+
+    <nav aria-label="Primary navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <button type="button" id="dark-mode-toggle">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section">
+      <div class="hero-copy">
+        <p class="eyebrow">Joint Technical Portfolio</p>
+        <h1>Shah &amp; Zhen</h1>
+        <p class="tagline">
+          Building resilient software, forensic-ready backend systems, and clean user interfaces.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="cta-button">Explore Projects</a>
+          <a href="#contact" class="secondary-link">Get in Touch</a>
+        </div>
+      </div>
+
+      <div class="partner-profiles">
+        <figure class="profile-card">
+          <img
+            src="images/vedant-shah.jpg"
+            alt="Headshot portrait of Vedant Shah"
+            width="220"
+            height="220"
+          >
+          <figcaption>
+            <strong>Vedant Shah</strong>
+            <span>IT (Computer Forensics) &amp; CS Minor</span>
+          </figcaption>
+        </figure>
+
+        <figure class="profile-card">
+          <img
+            src="images/christian-zhen.jpg"
+            alt="Headshot portrait of Christian Zhen"
+            width="220"
+            height="220"
+          >
+          <figcaption>
+            <strong>Christian Zhen</strong>
+            <span>IT (Computer Forensics)</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="about" class="content-section">
+      <h2>About me</h2>
+
+      <div class="about-grid">
+        <article class="about-card">
+          <h3>Vedant Shah</h3>
+          <p>
+            I am a sophomore pursuing a B.S. in Information Technology with a Computer Forensics
+            concentration and a Computer Science minor at the University of Massachusetts Boston.
+            My coursework and hackathon projects focus on Python, Java, C, SQL, and building
+            reliable desktop and backend tools, and I am seeking summer internships in software
+            engineering, backend development, or cybersecurity.
+          </p>
+        </article>
+
+        <article class="about-card">
+          <h3>Christian Zhen</h3>
+          <p>
+            I am a student pursuing a B.S. in Information Technology with a Computer Forensics
+            concentration at the University of Massachusetts Boston. Through my coursework and
+            on-campus work with UMass Boston Transportation Services, I have built strong skills
+            in database and record management, point-of-sale operations, and clear client
+            communication, and I am looking for opportunities in information technology and
+            cybersecurity.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="content-section">
+      <h2>Projects</h2>
+      <p class="section-subtitle">
+        Filter by category, or click Technical Skills on any card to see the stack used.
+      </p>
+
+      <div id="filter-buttons" role="group" aria-label="Filter projects by category">
+        <button type="button" class="filter-btn active" data-category="all">All</button>
+        <button type="button" class="filter-btn" data-category="Web">Web</button>
+        <button type="button" class="filter-btn" data-category="Backend">Backend</button>
+        <button type="button" class="filter-btn" data-category="Data">Data</button>
+        <button type="button" class="filter-btn" data-category="Design">Design</button>
+      </div>
+
+      <div id="projects-container"></div>
+    </section>
+
+    <section id="skills" class="content-section">
+      <h2>Skills</h2>
+      <p class="section-subtitle">
+        Core engineering, analytical, and collaboration strengths across our joint work:
+      </p>
+      <ul class="skills-list">
+        <li>Version control, branching workflows, and collaborative code reviews using Git</li>
+        <li>Requirements analysis, edge-case testing, and systematic browser debugging</li>
+        <li>Accessible, semantic HTML5 structure and responsive CSS Flexbox layouts</li>
+        <li>Relational schema design, SQL querying, and structured database record management</li>
+        <li>Clear technical documentation and live product demonstrations for stakeholders</li>
+        <li>Cross-functional teamwork under tight hackathon and academic deadlines</li>
+      </ul>
+    </section>
+
+    <section id="experience" class="content-section">
+      <h2>Education and experience</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Where</th>
+            <th>Role or degree</th>
+            <th>Dates</th>
+            <th>What you did</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="Where">University of Massachusetts Boston</td>
+            <td data-label="Role or degree">Vedant Shah &mdash; B.S. in Information Technology (Computer Forensics) &amp; CS Minor</td>
+            <td data-label="Dates">Fall 2025 &ndash; Present</td>
+            <td data-label="What you did">
+              Completed Programming in C, Programming in Java, and Database Management, and am
+              currently taking Web Fluency, while maintaining strong academic standing.
+            </td>
+          </tr>
+          <tr>
+            <td data-label="Where">Forensic Cybertech</td>
+            <td data-label="Role or degree">Vedant Shah &mdash; Cybersecurity &amp; Digital Forensics Intern</td>
+            <td data-label="Dates">Summer 2026</td>
+            <td data-label="What you did">
+              Assisted with forensic evidence documentation, log review workflows, and security
+              reporting procedures.
+            </td>
+          </tr>
+          <tr>
+            <td data-label="Where">UMass Boston Campus &amp; Student Life</td>
+            <td data-label="Role or degree">Vedant Shah &mdash; Information Desk Student Worker &amp; Classical Guitar Club President</td>
+            <td data-label="Dates">Fall 2026 &ndash; Present</td>
+            <td data-label="What you did">
+              Provided campus support to students and visitors while founding and leading board
+              operations for a registered student organization.
+            </td>
+          </tr>
+          <tr>
+            <td data-label="Where">University of Massachusetts Boston</td>
+            <td data-label="Role or degree">Christian Zhen &mdash; B.S. in Information Technology (Computer Forensics)</td>
+            <td data-label="Dates">Fall 2025 &ndash; Present</td>
+            <td data-label="What you did">
+              Completed core coursework in information technology, computer forensics, and
+              databases, and am currently taking Web Fluency.
+            </td>
+          </tr>
+          <tr>
+            <td data-label="Where">UMass Boston Transportation Services</td>
+            <td data-label="Role or degree">Christian Zhen &mdash; Front Desk Clerk</td>
+            <td data-label="Dates">Fall 2026 &ndash; Present</td>
+            <td data-label="What you did">
+              Answered calls and voicemails, processed parking payments through a point-of-sale
+              system, balanced daily transactions, drafted emails and memos, and maintained
+              database and filing records.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="contact" class="content-section">
+      <h2>Contact</h2>
+      <p class="section-subtitle">
+        Reach out directly by email or send a message using the form below.
+      </p>
+
+      <div class="direct-emails">
+        <p><strong>Vedant Shah:</strong> v.shah011@umb.edu</p>
+        <p><strong>Christian Zhen:</strong> Christian.zhen001@umb.edu</p>
+      </div>
+
+      <form id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="visitor-name">Name</label>
+          <input type="text" id="visitor-name" name="name" placeholder="Your name">
+          <p id="name-error" class="error-message" aria-live="polite"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="visitor-email">Email</label>
+          <input type="email" id="visitor-email" name="email" placeholder="Your email address">
+          <p id="email-error" class="error-message" aria-live="polite"></p>
+        </div>
+
+        <div class="form-group">
+          <div class="label-row">
+            <label for="visitor-message">Message</label>
+            <span id="message-counter" class="char-counter">0/200</span>
+          </div>
+          <textarea
+            id="visitor-message"
+            name="message"
+            maxlength="200"
+            rows="4"
+            placeholder="Tell us about a role, project, or collaboration..."
+          ></textarea>
+          <p id="message-error" class="error-message" aria-live="polite"></p>
+        </div>
+
+        <button type="submit" id="send-button">Send</button>
+      </form>
+
+      <p id="thank-you-message" class="thank-you-banner hidden" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      Vedant Shah &amp; Christian Zhen &bull; &copy; <span id="copyright-year"></span>
+    </p>
+    <p>
+      <a href="https://github.com/Codersparadis210" target="_blank" rel="noopener noreferrer">
+        Vedant GitHub
+      </a>
+      &bull;
+      <a href="https://github.com/Christian-Zhen" target="_blank" rel="noopener noreferrer">
+        Christian GitHub
+      </a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
